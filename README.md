@@ -97,7 +97,7 @@ The branch has one core router, one switch, one server and three client PCs. A s
 ### Subinterface configuration
 
 <p align="center">
-  <img src="images/04-router-subinterface-config.png" alt="Running config of G0/1.10 and G0/1.30" width="90%">
+  <img src="images/04-router-subinterfaces-config.png" alt="Running config of G0/1.10 and G0/1.30" width="90%">
 </p>
 <p align="center"><em>Figure 04 · Each client subinterface carries its VLAN tag, gateway address, DHCP relay, inbound ACL and <code>ip nat inside</code>.</em></p>
 
