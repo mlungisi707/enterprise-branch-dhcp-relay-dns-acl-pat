@@ -119,7 +119,7 @@ The branch has one core router, one switch, one server and three client PCs. A s
 ### What a client receives
 
 <p align="center">
-  <img src="images/06-client-lease-pc-a1.png" alt="ipconfig /all on PC-A1" width="90%">
+  <img src="images/06-client-lease-pca1.png" alt="ipconfig /all on PC-A1" width="90%">
 </p>
 <p align="center"><em>Figure 06 · PC-A1 got <code>192.168.10.101/24</code>, gateway <code>192.168.10.1</code>, and both the DHCP server and the DNS server are <code>192.168.20.10</code>. The lease lasts 24 hours.</em></p>
 
