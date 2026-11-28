@@ -226,7 +226,7 @@ ip access-list extended GUEST-IN
 <p align="center"><em>Figure 11 · <strong>Before the ACL</strong>, PC-A1 (users) pings PC-B1 (guest) with 4 of 4 replies. Nothing separates the VLANs yet.</em></p>
 
 <p align="center">
-  <img src="images/12-after-acl-blocked-pings.png" alt="PC-A1 pings are blocked after the ACL" width="90%">
+  <img src="images/12-after-acl-blocked.png" alt="PC-A1 pings are blocked after the ACL" width="90%">
 </p>
 <p align="center"><em>Figure 12 · <strong>After the ACL</strong>, pings from PC-A1 to the server and to the guest PC get "Destination net unreachable" from <code>192.168.10.1</code>. Windows prints "0% loss" because it counts these replies, but they come from the gateway, not from the target, so the traffic was blocked.</em></p>
 
