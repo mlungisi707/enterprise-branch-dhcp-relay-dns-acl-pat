@@ -84,7 +84,7 @@ All three diagrams are drawn from the lab in Figure 01 and the verified outputs 
 <p align="center"><em>Diagram A · Physical topology: devices, ports and the six cables from the cabling table.</em></p>
 
 <p align="center">
-  <img src="diagrams/logical-topology.svg" alt="Logical topology with subnets, gateways and policy" width="95%">
+  <img src="diagrams/logical-topology(1).svg" alt="Logical topology with subnets, gateways and policy" width="95%">
 </p>
 <p align="center"><em>Diagram B · Logical topology: three VLAN subnets, their gateways, and where relay, ACLs and NAT sit.</em></p>
 
