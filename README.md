@@ -14,18 +14,6 @@
 </div>
 
 
-## 🎯 At a glance
-
-| Skill | What was built | Proof |
-|---|---|---|
-| **VLAN segmentation and trunking** | Three VLANs, one 802.1Q trunk, router-on-a-stick subinterfaces | Figures 02, 03, 04 |
-| **Centralised DHCP with relay** | One DHCP server in VLAN 20 serving the user and guest VLANs through `ip helper-address` | Figures 05, 06, 20, 21, 22 |
-| **DNS** | `lab.local` records on the same server, handed to clients by DHCP | Figures 07, 08, 09, 10, 23, 24 |
-| **ACL security policy** | Separate inbound ACLs for users and guests, with hit counters as proof | Figures 11, 12, 13, 14, 15 |
-| **NAT overload (PAT)** | Private VLANs share one public address through the WAN interface | Figures 16, 17, 18, 19 |
-| **Troubleshooting** | Relay removed and DNS stopped on purpose, then fixed | Figures 20, 21, 22, 23, 24 |
-
----
 
 ## 🧭 01 · Network design
 
