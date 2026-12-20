@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Enterprise%20Branch%20Network&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=DHCP%20Relay%20%C2%B7%20DNS%20%C2%B7%20ACL%20Policy%20%C2%B7%20NAT%20Overload&descSize=20&descAlignY=60" width="100%" alt="Enterprise Branch Network banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:2563EB&height=230&section=header&text=Enterprise%20Branch%20Network&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=DHCP%20Relay%20%C2%B7%20DNS%20%C2%B7%20ACL%20Policy%20%C2%B7%20NAT%20Overload&descSize=20&descAlignY=60" width="100%" alt="Enterprise Branch Network banner"/>
 
 ![Platform](https://img.shields.io/badge/Platform-Ping%20My%20Network-0A66C2?style=for-the-badge)
 ![DHCP](https://img.shields.io/badge/DHCP-Relay%20%2B%20Multi--VLAN%20Scopes-2EA44F?style=for-the-badge)
@@ -73,6 +73,25 @@ The branch has one core router, one switch, one server and three client PCs. A s
 | VLAN 10 · USERS | `192.168.10.0/24` | `192.168.10.1` | PC-A1, PC-A2 (DHCP, from `.100`) |
 | VLAN 20 · SERVERS | `192.168.20.0/24` | `192.168.20.1` | DHCP-DNS-Server, static `192.168.20.10` |
 | VLAN 30 · GUEST | `192.168.30.0/24` | `192.168.30.1` | PC-B1 (DHCP, from `.100`) |
+
+### Diagrams
+
+All three diagrams are drawn from the lab in Figure 01 and the verified outputs below. Nothing in them is invented.
+
+<p align="center">
+  <img src="diagrams/physical-topology.svg" alt="Physical topology with every port and cable" width="95%">
+</p>
+<p align="center"><em>Diagram A · Physical topology: devices, ports and the six cables from the cabling table.</em></p>
+
+<p align="center">
+  <img src="diagrams/logical-topology.svg" alt="Logical topology with subnets, gateways and policy" width="95%">
+</p>
+<p align="center"><em>Diagram B · Logical topology: three VLAN subnets, their gateways, and where relay, ACLs and NAT sit.</em></p>
+
+<p align="center">
+  <img src="diagrams/data-path-animated.svg" alt="Animated data path from PC-A1 to Internet-Sim" width="95%">
+</p>
+<p align="center"><em>Diagram C · Data path: PC-A1 looks up <code>internet-sim.lab.local</code>, then pings it through the ACL and NAT.</em></p>
 
 ---
 
@@ -342,6 +361,10 @@ ip nat inside source list NAT-USERS interface GigabitEthernet0/0 overload
 │   ├── internal-switch.txt
 │   ├── internet-sim.txt
 │   └── dhcp-dns-server.md
+├── diagrams/
+│   ├── physical-topology.svg
+│   ├── logical-topology.svg
+│   └── data-path-animated.svg
 └── images/
     └── 24 numbered evidence screenshots (01 to 24)
 ```
@@ -354,6 +377,6 @@ The `configs/` folder holds the exact commands and settings used, so the lab can
 
 **Built and documented by [@mlungisi707](https://github.com/mlungisi707)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=120&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=22&fontColor=ffffff" width="100%" alt="footer banner"/>
 
 </div>
