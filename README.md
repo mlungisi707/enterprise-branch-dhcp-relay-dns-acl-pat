@@ -13,22 +13,6 @@
 
 </div>
 
----
-
-## 📑 Contents
-
-1. [At a glance](#-at-a-glance)
-2. [Network design](#-01--network-design)
-3. [Layer 2 and Layer 3 foundation](#-02--layer-2-and-layer-3-foundation)
-4. [DHCP with relay](#-03--dhcp-with-relay)
-5. [DNS](#-04--dns)
-6. [ACL security policy](#-05--acl-security-policy)
-7. [NAT overload (PAT)](#-06--nat-overload-pat)
-8. [Troubleshooting matrix](#-07--troubleshooting-matrix)
-9. [Design decisions and notes](#-08--design-decisions-and-notes)
-10. [Repository structure](#-repository-structure)
-
----
 
 ## 🎯 At a glance
 
