@@ -314,10 +314,6 @@ ip nat inside source list NAT-USERS interface GigabitEthernet0/0 overload
 │   ├── internal-switch.txt
 │   ├── internet-sim.txt
 │   └── dhcp-dns-server.md
-├── diagrams/
-│   ├── physical-topology.svg
-│   ├── logical-topology.svg
-│   └── data-path-animated.svg
 └── images/
     └── 24 numbered evidence screenshots (01 to 24)
 ```
