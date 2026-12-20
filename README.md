@@ -79,7 +79,7 @@ The branch has one core router, one switch, one server and three client PCs. A s
 All three diagrams are drawn from the lab in Figure 01 and the verified outputs below. Nothing in them is invented.
 
 <p align="center">
-  <img src="diagrams/physical-topology.svg" alt="Physical topology with every port and cable" width="95%">
+  <img src="diagrams/physical-topology(1).svg" alt="Physical topology with every port and cable" width="95%">
 </p>
 <p align="center"><em>Diagram A · Physical topology: devices, ports and the six cables from the cabling table.</em></p>
 
