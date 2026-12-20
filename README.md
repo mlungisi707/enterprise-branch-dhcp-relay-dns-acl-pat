@@ -324,6 +324,10 @@ The `configs/` folder holds the exact commands and settings used, so the lab can
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=120&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=22&fontColor=ffffff" width="100%" alt="footer banner"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,100:0F766E&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20Enterprise%20Branch%20DHCP%20Relay%2C%20DNS%2C%20ACL%20and%20NAT%20Lab&descSize=14&descAlignY=78" width="100%" alt="footer banner"/>
+
+</div>
 
 </div>
