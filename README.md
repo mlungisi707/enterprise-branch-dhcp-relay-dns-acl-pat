@@ -74,26 +74,7 @@ The branch has one core router, one switch, one server and three client PCs. A s
 | VLAN 20 · SERVERS | `192.168.20.0/24` | `192.168.20.1` | DHCP-DNS-Server, static `192.168.20.10` |
 | VLAN 30 · GUEST | `192.168.30.0/24` | `192.168.30.1` | PC-B1 (DHCP, from `.100`) |
 
-### Diagrams
 
-All three diagrams are drawn from the lab in Figure 01 and the verified outputs below. Nothing in them is invented.
-
-<p align="center">
-  <img src="diagrams/physical-topology(1).svg" alt="Physical topology with every port and cable" width="95%">
-</p>
-<p align="center"><em>Diagram A · Physical topology: devices, ports and the six cables from the cabling table.</em></p>
-
-<p align="center">
-  <img src="diagrams/logical-topology(1).svg" alt="Logical topology with subnets, gateways and policy" width="95%">
-</p>
-<p align="center"><em>Diagram B · Logical topology: three VLAN subnets, their gateways, and where relay, ACLs and NAT sit.</em></p>
-
-<p align="center">
-  <img src="diagrams/data-path-animated.svg" alt="Animated data path from PC-A1 to Internet-Sim" width="95%">
-</p>
-<p align="center"><em>Diagram C · Data path: PC-A1 looks up <code>internet-sim.lab.local</code>, then pings it through the ACL and NAT.</em></p>
-
----
 
 ## 🧱 02 · Layer 2 and Layer 3 foundation
 
