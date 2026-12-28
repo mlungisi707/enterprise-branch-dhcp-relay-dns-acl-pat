@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:2563EB&height=230&section=header&text=Enterprise%20Branch%20Network&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=DHCP%20Relay%20%C2%B7%20DNS%20%C2%B7%20ACL%20Policy%20%C2%B7%20NAT%20Overload&descSize=20&descAlignY=60" width="100%" alt="Enterprise Branch Network banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B76E79,50:2A1A1F,100:5F7A6B&height=230&section=header&text=Enterprise%20Branch%20Network&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=DHCP%20Relay%20%C2%B7%20DNS%20%C2%B7%20ACL%20Policy%20%C2%B7%20NAT%20Overload&descSize=20&descAlignY=60" width="100%" alt="Enterprise Branch Network banner"/>
 
-![Platform](https://img.shields.io/badge/Platform-Ping%20My%20Network-0A66C2?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/DHCP-Relay%20%2B%20Multi--VLAN%20Scopes-2EA44F?style=for-the-badge)
-![DNS](https://img.shields.io/badge/DNS-lab.local%20Records-8957E5?style=for-the-badge)
-![ACL](https://img.shields.io/badge/Security-Inbound%20ACLs-D73A49?style=for-the-badge)
-![NAT](https://img.shields.io/badge/NAT-PAT%20Overload-F08C00?style=for-the-badge)
-![Evidence](https://img.shields.io/badge/Evidence-24%20Screenshots-1F6FEB?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Ping%20My%20Network-B76E79?style=for-the-badge&labelColor=2A1A1F)
+![DHCP](https://img.shields.io/badge/DHCP-Relay%20%2B%20Multi--VLAN%20Scopes-5F7A6B?style=for-the-badge&labelColor=2A1A1F)
+![DNS](https://img.shields.io/badge/DNS-lab.local%20Records-B76E79?style=for-the-badge&labelColor=2A1A1F)
+![ACL](https://img.shields.io/badge/Security-Inbound%20ACLs-5F7A6B?style=for-the-badge&labelColor=2A1A1F)
+![NAT](https://img.shields.io/badge/NAT-PAT%20Overload-B76E79?style=for-the-badge&labelColor=2A1A1F)
+![Evidence](https://img.shields.io/badge/Evidence-24%20Screenshots-5F7A6B?style=for-the-badge&labelColor=2A1A1F)
 
 **A segmented branch office where one server hands out addresses and names to three VLANs, a router enforces who can talk to whom, and NAT gives everyone internet access. Every claim below is backed by a screenshot.**
 
 </div>
 
-
+---
 
 ## 🧭 01 · Network design
 
-![Section](https://img.shields.io/badge/VLANs%20%C2%B7%20Router--on--a--Stick%20%C2%B7%20Static%20Server-0A66C2?style=for-the-badge)
+![Section](https://img.shields.io/badge/VLANs%20%C2%B7%20Router--on--a--Stick%20%C2%B7%20Static%20Server-B76E79?style=for-the-badge)
 
 The branch has one core router, one switch, one server and three client PCs. A second router stands in for the internet. The server lives in its own VLAN so the router can control access to it.
 
@@ -46,11 +46,11 @@ The branch has one core router, one switch, one server and three client PCs. A s
 | VLAN 20 · SERVERS | `192.168.20.0/24` | `192.168.20.1` | DHCP-DNS-Server, static `192.168.20.10` |
 | VLAN 30 · GUEST | `192.168.30.0/24` | `192.168.30.1` | PC-B1 (DHCP, from `.100`) |
 
-
+---
 
 ## 🧱 02 · Layer 2 and Layer 3 foundation
 
-![Section](https://img.shields.io/badge/Trunk%20%C2%B7%20Subinterfaces%20%C2%B7%20Routing%20Table-0E8A6D?style=for-the-badge)
+![Section](https://img.shields.io/badge/Trunk%20%C2%B7%20Subinterfaces%20%C2%B7%20Routing%20Table-5F7A6B?style=for-the-badge)
 
 ### VLANs and trunk on the switch
 
@@ -77,7 +77,7 @@ The branch has one core router, one switch, one server and three client PCs. A s
 
 ## 📬 03 · DHCP with relay
 
-![Section](https://img.shields.io/badge/ip%20helper--address%20%C2%B7%20Two%20Scopes%20%C2%B7%20One%20Server-2EA44F?style=for-the-badge)
+![Section](https://img.shields.io/badge/ip%20helper--address%20%C2%B7%20Two%20Scopes%20%C2%B7%20One%20Server-B76E79?style=for-the-badge)
 
 **What it is.** DHCP gives devices an address, gateway and DNS server automatically. A client asks with a broadcast, and routers do not forward broadcasts. Here the server sits in VLAN 20 while the clients sit in VLAN 10 and VLAN 30, so Core-Router relays the request with `ip helper-address 192.168.20.10` on the two client subinterfaces. VLAN 20 has no relay because the server is already there.
 
@@ -118,7 +118,7 @@ The relay was removed from VLAN 30 only. The DHCP server stayed switched on the 
 
 ## 🔎 04 · DNS
 
-![Section](https://img.shields.io/badge/lab.local%20%C2%B7%20A%20Records%20%C2%B7%20Served%20Through%20DHCP-8957E5?style=for-the-badge)
+![Section](https://img.shields.io/badge/lab.local%20%C2%B7%20A%20Records%20%C2%B7%20Served%20Through%20DHCP-5F7A6B?style=for-the-badge)
 
 **What it is.** DNS turns names into addresses so people use `www.lab.local` instead of `192.168.20.10`. The same server answers DNS, and the pools tell every client to use it, so no PC has a hand-typed DNS setting.
 
@@ -158,7 +158,7 @@ The relay was removed from VLAN 30 only. The DHCP server stayed switched on the 
 
 ## 🛡️ 05 · ACL security policy
 
-![Section](https://img.shields.io/badge/Inbound%20ACLs%20%C2%B7%20Least%20Access%20%C2%B7%20Hit%20Counters-D73A49?style=for-the-badge)
+![Section](https://img.shields.io/badge/Inbound%20ACLs%20%C2%B7%20Least%20Access%20%C2%B7%20Hit%20Counters-B76E79?style=for-the-badge)
 
 **What it is.** An access list is a set of permit and deny rules checked in order. Each client VLAN has its own list, applied **inbound** on its subinterface, so traffic is judged before it is routed.
 
@@ -230,7 +230,7 @@ ip access-list extended GUEST-IN
 
 ## 🌐 06 · NAT overload (PAT)
 
-![Section](https://img.shields.io/badge/Many%20Private%20Hosts%20%C2%B7%20One%20Public%20Address-F08C00?style=for-the-badge)
+![Section](https://img.shields.io/badge/Many%20Private%20Hosts%20%C2%B7%20One%20Public%20Address-5F7A6B?style=for-the-badge)
 
 **What it is.** Private addresses cannot be routed on the internet. PAT (NAT overload) rewrites them to the router's one public address and keeps track of each conversation by its port number. Only the two client VLANs are translated, because the server has no reason to reach the internet.
 
@@ -273,7 +273,7 @@ ip nat inside source list NAT-USERS interface GigabitEthernet0/0 overload
 
 ## 🧰 07 · Troubleshooting matrix
 
-![Section](https://img.shields.io/badge/Symptom%20%E2%86%92%20Cause%20%E2%86%92%20Test%20%E2%86%92%20Fix-57606A?style=for-the-badge)
+![Section](https://img.shields.io/badge/Symptom%20%E2%86%92%20Cause%20%E2%86%92%20Test%20%E2%86%92%20Fix-B76E79?style=for-the-badge)
 
 | Symptom | Likely cause | How it was tested | Result | Evidence |
 |---|---|---|---|---|
@@ -286,7 +286,7 @@ ip nat inside source list NAT-USERS interface GigabitEthernet0/0 overload
 
 ## 📝 08 · Design decisions and notes
 
-![Section](https://img.shields.io/badge/Why%20It%20Was%20Built%20This%20Way-0969DA?style=for-the-badge)
+![Section](https://img.shields.io/badge/Why%20It%20Was%20Built%20This%20Way-5F7A6B?style=for-the-badge)
 
 **Design decisions**
 
@@ -324,10 +324,6 @@ The `configs/` folder holds the exact commands and settings used, so the lab can
 
 <div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,100:0F766E&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20Enterprise%20Branch%20DHCP%20Relay%2C%20DNS%2C%20ACL%20and%20NAT%20Lab&descSize=14&descAlignY=78" width="100%" alt="footer banner"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5F7A6B,50:2A1A1F,100:B76E79&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20Enterprise%20Branch%20DHCP%20Relay%2C%20DNS%2C%20ACL%20and%20NAT%20&descSize=14&descAlignY=78" width="100%" alt="footer banner"/>
 
 </div>
